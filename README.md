@@ -1,4 +1,4 @@
-# Cross-Game Music 0.1.32
+# Cross-Game Music 0.1.33
 
 Play the music of one Pokémon game while you play another. Pick a complete soundtrack (for example, play Red with the Emerald soundtrack), shuffle between all your games, or choose individual tracks per category, per song or per place.
 
