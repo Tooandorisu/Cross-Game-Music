@@ -1,4 +1,4 @@
-# Cross-Game Music 0.1.34
+# Cross-Game Music
 
 Play the music of one Pokémon game while you play another. Pick a complete soundtrack (for example, play Red with the Emerald soundtrack), shuffle between all your games, or choose individual tracks per category, per song or per place.
 
@@ -12,6 +12,7 @@ Play the music of one Pokémon game while you play another. Pick a complete soun
 - **Skip song:** in Shuffle mix or Random mix, play another song right now (menu row, or the Skip button in the WoobOS Music app). The song playing is never restarted.
 - **Random scope:** choose what Random mix changes: everything, only battles, or only the field. What it does not cover plays your soundtrack and your own choices as usual.
 - **Favorites and blocked songs:** in any track list, press **START** to mark a track as a favorite (♥) or block it (✕). In Shuffle and Random mix, favorites come up about three times as often and blocked songs never play. **This song** on the home screen marks the song playing now, and **Marked songs** lists every mark. Your own soundtrack, category, tune and place choices are never affected by marks.
+- **Share setup:** export your music choices as a small setup pack (a mod ZIP) to share, import other players' packs in the launcher, preview a setup before applying it, and restore your own setup afterwards. Favorites, blocked songs and volumes always stay yours.
 - **Song popup:** when a new track starts, a small popup shows the track and its game for about 3 seconds, in the style of the game you are playing. On a tall phone screen it sits in the space above the game; otherwise it slides in at the top, after the game's location name (Gen 3) has gone. It never pauses or blocks anything, does not show again when the same track starts over, and can be turned off in the menu.
 - **Game volume:** make one game's music louder or quieter (50% to 140%), to even out Game Boy and GBA soundtracks. **A** louder, **START** quieter.
 - **By category:** set a track for one role (Intro, Wild battle, Gym Leader battle, Cycling, Surfing, Pokémon Center, …) from any imported game. A category can also follow one game's whole soundtrack (**Game soundtrack**): for example battles from Emerald and towns from Gold.
